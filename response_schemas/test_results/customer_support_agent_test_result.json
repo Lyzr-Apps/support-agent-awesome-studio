@@ -1,0 +1,29 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "695bcdde6363be71980ee78e",
+  "test_message": "Do you offer customer support?",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-01-05T14:44:05.064376",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "answer": "Yes, we offer customer support to assist you with any questions or issues you might have. If you need further help or specific assistance, please let us know your query or contact our support team directly.",
+      "sources": [
+        "customer_support_faq"
+      ],
+      "follow_up_suggestions": [
+        "How can I contact customer support?",
+        "What are your support hours?",
+        "Can you help me with my order?"
+      ],
+      "escalation_needed": false
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-18T10:11:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"answer\": \"Yes, we offer customer support to assist you with any questions or issues you might have. If you need further help or specific assistance, please let us know your query or contact our support team directly.\",\n    \"sources\": [\"customer_support_faq\"],\n    \"follow_up_suggestions\": [\n      \"How can I contact customer support?\",\n      \"What are your support hours?\",\n      \"Can you help me with my order?\"\n    ],\n    \"escalation_needed\": false\n  },\n  \"metadata\": {\n    \"agent_name\": \"Customer Support Agent\",\n    \"timestamp\": \"2024-06-18T10:11:00Z\"\n  }\n}"
+}

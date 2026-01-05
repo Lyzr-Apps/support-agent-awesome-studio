@@ -1,0 +1,64 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "695bcdde6363be71980ee78e",
+  "agent_purpose": "assistant",
+  "description": "Customer support agent that answers queries using knowledge base, maintains conversation context, and provides brand-aligned responses with helpful tone. Escalates to human support when needed.",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "answer": "string",
+      "sources": [
+        "string"
+      ],
+      "follow_up_suggestions": [
+        "string"
+      ],
+      "escalation_needed": "boolean"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "answer": "Yes, we offer customer support to assist you with any questions or issues you might have. If you need further help or specific assistance, please let us know your query or contact our support team directly.",
+      "sources": [
+        "customer_support_faq"
+      ],
+      "follow_up_suggestions": [
+        "How can I contact customer support?",
+        "What are your support hours?",
+        "Can you help me with my order?"
+      ],
+      "escalation_needed": false
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-18T10:11:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "answer": "Yes, we offer customer support to assist you with any questions or issues you might have. If you need further help or specific assistance, please let us know your query or contact our support team directly.",
+      "sources": [
+        "customer_support_faq"
+      ],
+      "follow_up_suggestions": [
+        "How can I contact customer support?",
+        "What are your support hours?",
+        "Can you help me with my order?"
+      ],
+      "escalation_needed": false
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-18T10:11:00Z"
+    }
+  },
+  "test_timestamp": "2026-01-05T14:44:05.065474",
+  "test_passed": true
+}
